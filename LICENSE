@@ -1,0 +1,11 @@
+Copyright (c) 2026 Mohamed Yacoub, Mahmoud Atiya, Ismail Obeidat and Ahmad Abazied
+(the LURE team, King Abdullah II School for Information Technology, The University of Jordan).
+
+All rights reserved.
+
+This repository presents the LURE graduation project. Its text, images, diagrams and
+animation may be viewed and linked to. They may not be copied, modified, redistributed
+or used in other work without written permission from the authors.
+
+The third-party tools that LURE is built on (Wazuh, Velociraptor, Sysmon, Impacket,
+scikit-learn and others) keep their own licences.
